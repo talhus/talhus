@@ -1,9 +1,14 @@
 ### Hi, I'm Talha 👋
-Software Engineer  **Finland**, focused on building reliable backend systems and full-stack applications with **Go**, **C#**, **TypeScript**, **Redis** and **PostgreSQL**.
 
-🌐 Portfolio: [talhus.dev](https://talhus.dev) · ✉️ Email: [talhusdev@gmail.com]
+Software Developer based in **Finland**, building backend systems and full-stack web applications with **Go, TypeScript, C#, React/Next.js, PostgreSQL, Redis, RabbitMQ, and Docker**.
+
+↗ **Portfolio:** [talhus.dev](https://talhus.dev) · ↗ **LinkedIn:** [linkedin.com/in/talhus](https://linkedin.com/in/talhus) ·  **Email:** [talhusdev@gmail.com](mailto:talhusdev@gmail.com)
+
 ---
+
 ### Tech Stack
-- **Backend & Systems:** Go (Gin, net/http), PostgreSQL (`pgx`, migrations), Redis, RabbitMQ, REST APIs, Node.js, Rust (Tauri)
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, Astro
-- **Infrastructure & Quality:** Docker, Docker Compose, GitHub Actions (CI), Unit/Handler Testing, Linux
+
+- **Backend & Databases:** Go, PostgreSQL (`pgx`, ACID transactions, migrations), Redis, RabbitMQ, REST APIs, SSE
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Tailwind CSS
+- **Infrastructure & Testing:** Docker, Docker Compose, Linux, GitHub Actions (CI), Unit & Integration Testing
+- **Currently Studying:** C# (Object-Oriented Programming)
